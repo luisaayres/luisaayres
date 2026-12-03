@@ -2,7 +2,7 @@
 
 ## 📊 Analista de Dados Júnior
 
-Profissional em transição de carreira para Análise de Dados, com formação em Análise de Dados pela TripleTen.
+Profissional de Análise de Dados e Operações Júnior, com formação em Análise de Dados pela TripleTen.
 
 Tenho conhecimentos em Python, SQL, Power BI, Tableau e visualização de dados, com experiência prática em análise exploratória, tratamento e limpeza de dados, visualização, estatística e testes A/B.
 
