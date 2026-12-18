@@ -1,6 +1,6 @@
 # Olá! Eu sou a Luísa 
 
-## 📊 Analista de Dados Júnior
+## 📊 Analista de Dados
 
 Analista de Dados e Operações, com foco em Python, SQL, Power BI e formação em Análise de Dados pela TripleTen (2026).
 
