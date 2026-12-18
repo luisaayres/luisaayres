@@ -2,9 +2,9 @@
 
 ## 📊 Analista de Dados Júnior
 
-Profissional de Análise de Dados e Operações Júnior, com formação em Análise de Dados pela TripleTen.
+Analista de Dados e Operações, com foco em Python, SQL, Power BI e formação em Análise de Dados pela TripleTen (2026).
 
-Tenho conhecimentos em Python, SQL, Power BI, Tableau e visualização de dados, com experiência prática em análise exploratória, tratamento e limpeza de dados, visualização, estatística e testes A/B.
+Tenho conhecimentos em Python, SQL, Power BI, Tableau e visualização de dados, com experiência prática em análise exploratória, tratamento e limpeza de dados, visualização, estatística e testes A/B. Além de sólida experiência com indicadores de custos, análise de propostas, logística, acompanhamento de obras e suporte à área comercial, adquirida em mais de 5 anos de carreira como engenheira civil, nos setores de construção civil e energia solar.
 
 Meu objetivo é transformar dados em insights que apoiem decisões estratégicas e gerem valor para o negócio.
 
